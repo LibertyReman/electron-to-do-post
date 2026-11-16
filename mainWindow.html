@@ -11,7 +11,20 @@
     <header class="l-header"></header>
     <main>
       <div class="p-post">
-        <textarea class="c-scrollbar p-post__area js-post-area" spellcheck="false" wrap="off"></textarea>
+        <div class="p-post__editor">
+          <pre class="p-post__highlight js-highlight-layer" aria-hidden="true"></pre>
+          <textarea class="c-scrollbar p-post__area js-post-area" spellcheck="false" wrap="off"></textarea>
+        </div>
+      </div>
+
+      <div id="search-container" class="p-post__search" style="display: none;">
+        <div class="p-post__search-inner">
+          <label class="p-post__search-label" for="search-bar">検索</label>
+          <input type="text" id="search-bar" class="p-post__search-input" placeholder="文字を入力..." autocomplete="off">
+          <span id="search-status" class="p-post__search-status">0件</span>
+          <button id="search-next" class="c-button">次へ</button>
+          <button id="search-close" class="c-button c-button--icon" aria-label="検索を閉じる">×</button>
+        </div>
       </div>
     </main>
     <script src="./mainWindow.js"></script>
