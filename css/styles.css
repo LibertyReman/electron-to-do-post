@@ -99,8 +99,15 @@ html {
 
 .p-post__highlight::-webkit-scrollbar-thumb,
 .p-post__area::-webkit-scrollbar-thumb {
-  background: rgba(0, 0, 0, 0.45);
+  background: transparent;
   border-radius: 4px;
+}
+
+.p-post__editor:hover .p-post__highlight::-webkit-scrollbar-thumb,
+.p-post__editor:hover .p-post__area::-webkit-scrollbar-thumb,
+.p-post__editor.is-scrolling .p-post__highlight::-webkit-scrollbar-thumb,
+.p-post__editor.is-scrolling .p-post__area::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.5);
 }
 
 .p-post__highlight::-webkit-scrollbar-corner,
